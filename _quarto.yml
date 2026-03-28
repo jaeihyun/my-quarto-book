@@ -2,8 +2,8 @@ project:
   type: book
 
 book:
-  title: "my-quarto-book\nmy-quarto-book"
-  author: "Norah Jones"
+  title: "my-quarto-book"
+  author: "Park Jaehyun"
   date: "3/8/2026"
   chapters:
     - index.qmd
